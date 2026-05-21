@@ -1,6 +1,6 @@
-def main():
-    print("Hello from agentic-ai-v1!")
+import os
+from dotenv import load_dotenv
 
-
-if __name__ == "__main__":
-    main()
+load_dotenv()
+api_key = os.environ.get("GEMINI_API_KEY")
+print(f"GEMINI_API_KEY: {api_key}")
